@@ -23,7 +23,7 @@ I enjoy working with data, building applications and solving practical business 
 ## 🚀 Featured Projects
 
 ### 1. Employee Management REST API
-Developing a REST API application for managing employee records.
+Developed a REST API application for managing employee records.
 
 **Technologies:** Python, FastAPI, Pydantic
 
